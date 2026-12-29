@@ -1,6 +1,6 @@
 # parlaplay
 
-Small games for people learning a language, on one site with one login: [parlaplay.games](https://parlaplay.games), launching Friday November 13, 2026. Each game is a round against the computer: 24 faces, one of them hidden, and yes-or-no questions to find it. Every question you ask or answer is in the language you're learning, and gets checked, so a wrong article or verb gets caught and explained. Built for phones first.
+Small games for people learning a language, on one site with one login: [parlaplay.games](https://parlaplay.games). It has not launched: the project is paused (December 2026). Each game is a round against the computer: 24 faces, one of them hidden, and yes-or-no questions to find it. Every question you ask or answer is in the language you're learning, and gets checked, so a wrong article or verb gets caught and explained. Built for phones first.
 
 | Language | Game | Level | Where |
 |---|---|---|---|

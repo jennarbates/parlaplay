@@ -17,7 +17,7 @@ parlaplay is a website of small games for people learning a language: guess the 
 7. [Tools, libraries, services and formats](#7-tools-libraries-services-and-formats)
 8. [The Italian workbook](#8-the-italian-workbook)
 9. [Process](#9-process)
-10. [Platform decisions (D1 to D23)](#10-platform-decisions)
+10. [Platform decisions (D1 to D24)](#10-platform-decisions)
 11. [Chi è? decisions (D1 to D36)](#11-chi-è-decisions)
 12. [谁？ decisions (D1 to D25)](#12-谁-decisions)
 13. [Desktop decisions: Chi è? (DD) and 谁？ (ZD)](#13-desktop-decisions)
@@ -382,6 +382,7 @@ Source: [`docs/spec.md`](docs/spec.md), decision log.
 | D21 | Oct 7 | Lexicon ids must be disjoint across languages | Makes the compatibility window safe and keeps Progress labels unambiguous | not recorded | In force |
 | D22 | Oct 7 | The handoff gzips its data and refuses above 900 KB encoded | Measured: 1 MB fragments arrive and 2 MB are refused on desktop; gzip makes JSON several times smaller, and a clear refusal beats a silent failure | not recorded | In force |
 | D23 | Oct 8 | A logo (speech bubble and stroke-drawn wordmark) at the top left of every screen but `/import`, including the game, linking to `/`; the bubble alone in the game's top bar on phones | One way home from anywhere; `/` is the home page, listing every language and game (4.3). The round is saved, so leaving the game loses nothing. `/import` is excluded so a handoff cannot be abandoned halfway. The full logo would push the game bar's items off one line at 360 px | Full logo in the game bar | In force |
+| D24 | Dec 7 | `chie.parlaplay.games` redirects plainly to `parlaplay.games`; no handoff page is deployed (replaces D9 and D10) | There are no old players to carry over | Deploy the handoff page | In force |
 
 ## 11. Chi è? decisions
 
@@ -564,14 +565,14 @@ Making money is **not decided**. The review ranked: sell the workbook (about a d
 
 ## 16. Open questions and mismatches
 
-Things worth your answer or a fix if the project resumes. None was changed.
+Things worth your answer or a fix if the project resumes. Rows 3 and 4 were fixed on Dec 28; the others are unchanged.
 
 | # | What | Why it matters |
 |---|---|---|
 | 1 | **Selling the workbook clashes with its licence.** The review suggests selling it; the source book is CC BY-NC 4.0 ("NC" = no commercial use) | Selling an adaptation needs the authors' permission |
 | 2 | The privacy note does not mention the workbook or Google Fonts | The workbook loads fonts from Google, which sees the visitor's IP address, and it syncs progress to accounts |
-| 3 | The platform decision log still says D9 handoff, D10 keep 6 months, D20 launch Nov 13 | The Dec 7 choice to skip the handoff was never logged |
-| 4 | README says "launching Friday November 13, 2026" | That date passed |
+| 3 | The platform decision log still says D9 handoff, D10 keep 6 months, D20 launch Nov 13 | Partly fixed: D24 logs the Dec 7 choice to skip the handoff. D20 still gives the old launch date |
+| 4 | README says "launching Friday November 13, 2026" | Fixed: the README now says the project is paused |
 | 5 | ZD17 (round log closed at Level 2) and ZD19 (no attribute list on desktop) | Recorded as decided for you, to be confirmed |
 | 6 | Outside review of the Italian and the Chinese | No completed review is recorded. The Chi è stato? packet asked for a reply by Dec 2; no reply is recorded |
 | 7 | Some spec notes are still `TBD:` for the reviewer, such as whether `quale è` is accepted | Affects what the game marks as right |
