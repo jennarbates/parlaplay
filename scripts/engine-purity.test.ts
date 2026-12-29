@@ -3,6 +3,7 @@
 // the same rules. ESLint enforces them while editing; this test makes CI fail
 // even if the lint config changes.
 import { readdirSync, readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { describe, expect, test } from "vitest";
 
 type PureDir = {
@@ -15,13 +16,13 @@ type PureDir = {
 const pureDirs: PureDir[] = [
   ...(["it", "zh"] as const).map((code) => ({
     name: `languages/${code}/engine/`,
-    dir: new URL(`../src/languages/${code}/engine/`, import.meta.url).pathname,
+    dir: fileURLToPath(new URL(`../src/languages/${code}/engine/`, import.meta.url)),
     allowed: (from: string, statement: string) =>
       from.startsWith("../content/") && statement.startsWith("import type"),
   })),
   {
     name: "core/state/",
-    dir: new URL("../src/core/state/", import.meta.url).pathname,
+    dir: fileURLToPath(new URL("../src/core/state/", import.meta.url)),
     allowed: (from, statement) => from.startsWith("../") && statement.startsWith("import type"),
   },
 ];

@@ -4,6 +4,7 @@
 // so `pnpm build` fails and `pnpm dev` shows an error overlay on bad content.
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import type { Plugin } from "vite";
 import type { ZodType } from "zod";
 import { RegistryFile, type GameId, type LanguageCode } from "../src/core/languages.ts";
@@ -40,7 +41,7 @@ const content = (
   code,
   game,
   folder,
-  dir: new URL(`../src/languages/${folder}/content/`, import.meta.url).pathname,
+  dir: fileURLToPath(new URL(`../src/languages/${folder}/content/`, import.meta.url)),
   schemas,
   ...(check && { check }),
 });
@@ -117,7 +118,7 @@ export function validateRegistryFile(file: string): string[] {
   );
 }
 
-export const registryFile = new URL("../src/core/languages.json", import.meta.url).pathname;
+export const registryFile = fileURLToPath(new URL("../src/core/languages.json", import.meta.url));
 
 export function contentCheck(
   languages = languageContent,
