@@ -6,6 +6,7 @@
 //
 // Final art replaces these files by name; nothing reads this script at runtime.
 import { mkdirSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { artViewBox, eyeColors, hairColors, skins } from "../../src/languages/it/content/art.ts";
 
 type HairColor = (typeof hairColors)[number];
@@ -158,7 +159,7 @@ export function placeholderArt(): Record<string, string> {
   };
 }
 
-export const artDir = new URL("../../public/art/it/", import.meta.url).pathname;
+export const artDir = fileURLToPath(new URL("../../public/art/it/", import.meta.url));
 
 if (import.meta.main) {
   mkdirSync(artDir, { recursive: true });

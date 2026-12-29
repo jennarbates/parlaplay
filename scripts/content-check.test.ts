@@ -1,6 +1,7 @@
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { build } from "vite";
 import { afterEach, describe, expect, test } from "vitest";
 import { RegistryFile } from "../src/core/languages.ts";
@@ -196,7 +197,7 @@ describe("the build fails on invalid content", () => {
   });
 
   test("vite build throws on a giallo case that cannot be solved (GS 5.4)", async () => {
-    const real = new URL("../src/languages/it/giallo/content/", import.meta.url).pathname;
+    const real = fileURLToPath(new URL("../src/languages/it/giallo/content/", import.meta.url));
     const cases = JSON.parse(readFileSync(join(real, "cases.json"), "utf8")) as {
       answers: { proves?: unknown }[];
     }[];
@@ -231,7 +232,7 @@ describe("the build fails on invalid content", () => {
   });
 
   test("the real giallo cases pass their invariants", () => {
-    const real = new URL("../src/languages/it/giallo/content/", import.meta.url).pathname;
+    const real = fileURLToPath(new URL("../src/languages/it/giallo/content/", import.meta.url));
     expect(gialloCases(real)).toEqual([]);
   });
 
