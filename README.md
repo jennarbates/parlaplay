@@ -130,7 +130,7 @@ The app is the Vite build served as Cloudflare Workers static assets ([wrangler.
 
 [scripts/cloudflare-build.ts](scripts/cloudflare-build.ts) picks the keys from the branch name, tags Sentry with the commit and environment, and fails the build if a variable is missing, if a preview would point at production, or if a key is a secret or service role key.
 
-One-time setup in the Cloudflare dashboard (Workers & Pages → Create → Import a repository → this repo):
+One-time setup in the Cloudflare dashboard. The Worker named in [wrangler.jsonc](wrangler.jsonc) already exists and builds from the old `Italian` repo, so don't import this repo as a new one. Open Workers & Pages → `italian` → Settings → Builds, select Disconnect, then Connect this repo:
 
 | Setting | Value |
 |---|---|
