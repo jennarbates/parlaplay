@@ -113,3 +113,7 @@ Dates are when each was merged (UTC). Commits pushed without a pull request are 
 **Decided:** write findings only. Fixing the stale documents, issues and cards was turned down for this change, because the audit was asked to leave the board and plan alone and one change does one thing. Business targets and pricing are left out because the repository is public.
 
 **Next:** the owner answers whether to lift the pause and which proposed cards to add.
+
+## December 31, 2026: audit follow-up
+
+**Tried:** added the proposed cards to the board through its script and recorded the owner's answers on two cards. **Happened:** 8 cards added, `pp-playtests` moved to Waiting on the owner. The move failed once because the board file was in use; a retry worked. **Decided:** run the playtests now on the playtest site; no payment build card until the money question is answered. The plan file was left as it was. Nothing was deployed and no invite was sent. **Next:** the owner sends the invites; the playtest site needs a redeploy first, which is not approved yet. Nothing visual to picture.

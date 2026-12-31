@@ -4,6 +4,10 @@ Audited December 31, 2026. Sources: the project board's plan (written December 7
 
 This repository is public, so business targets and pricing stay off this page.
 
+## Update, December 31
+
+The counts and tables below are the board as audited. Afterwards the owner approved running the playtests now, on the playtest site, and adding the proposed cards. Eight were added (all but the payment build card, which waits for `pp-money`), and `pp-playtests` moved to Waiting on the owner. The board now has 19 cards: 15 open, 4 done. Of the 13 plan steps, only building the payment option has no card. Sending the invites is the owner's step, and none has been sent.
+
 ## Summary
 
 - **The project is still paused** (since December 7), and `parlaplay.games` still has no address record.
@@ -89,7 +93,7 @@ Checked and unchanged: `chie.parlaplay.games` answers and is still the old Chi Ã
 
 ## Proposed cards
 
-Not added to the board. Each needs the owner's approval.
+Approved and added on December 31, except the stage 4 card.
 
 | Stage | Proposed card | Owner | Done when |
 | --- | --- | --- | --- |
