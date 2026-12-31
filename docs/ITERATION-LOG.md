@@ -103,3 +103,29 @@ Reasons for individual choices are in [DECISIONS.md](../DECISIONS.md) and the sp
 | 2026-12-31 | #173 | open | Record notes from archived chats |
 
 Dates are when each was merged (UTC). Commits pushed without a pull request are in the git history.
+
+## December 31, 2026: long-term plan audit
+
+**Tried:** compared the project board's plan and cards with the repository, its issues, pull requests and milestones, and made read-only DNS and web checks. Result and diagram: [PLAN-AUDIT.md](PLAN-AUDIT.md). Nothing visual changed, so there are no screenshots.
+
+**Happened:** 11 cards (7 open, 4 done). Of 13 plan steps, 2 are done, 7 carded and 4 have no card. The spec, runbook and two issues still describe the handoff page that D24 dropped. Nothing planned can count guest players. The test suites were not rerun.
+
+**Decided:** write findings only. Fixing the stale documents, issues and cards was turned down for this change, because the audit was asked to leave the board and plan alone and one change does one thing. Business targets and pricing are left out because the repository is public.
+
+**Next:** the owner answers whether to lift the pause and which proposed cards to add.
+
+## December 31, 2026: audit follow-up
+
+**Tried:** added the proposed cards to the board through its script and recorded the owner's answers on two cards. **Happened:** 8 cards added, `pp-playtests` moved to Waiting on the owner. The move failed once because the board file was in use; a retry worked. **Decided:** run the playtests now on the playtest site; no payment build card until the money question is answered. The plan file was left as it was. Nothing was deployed and no invite was sent. **Next:** the owner sends the invites; the playtest site needs a redeploy first, which is not approved yet. Nothing visual to picture.
+
+## December 31, 2026: playtest redeploy, waiting on sign-in
+
+**Tried:** the owner approved redeploying the playtest site from `main`. **Happened:** `pnpm deploy:playtest` needs the Supabase CLI, which is not installed, so the build was run with the staging project's public key, read from the live playtest site. The build passed and the staging sign-in service answered. The deploy did not run: Wrangler is not signed in. **Next:** the owner signs in with `wrangler login`, then `wrangler deploy -c wrangler.playtest.jsonc`. Nothing has changed on the live playtest site, so there is nothing to picture.
+
+## December 31, 2026: playtest site redeployed
+
+**Tried:** after the owner signed in to Cloudflare, deployed the build of `main` to the playtest Worker only. **Happened:** 69 files uploaded, version `5850b0e3-e687-4110-8503-85f6d4bf1bf0`. `/`, `/it`, `/zh`, `/quaderno/` and `/privacy` answered 200. A guest round of each game took one question and answered it, with no console errors. Not checked: the sign-in email, sync, a real phone. The production site and `chie.parlaplay.games` were not touched. **Next:** the owner tries the sign-in email once and sends the invites.
+
+| 谁？ home, phone width | Chi è? home, phone width |
+| --- | --- |
+| ![谁？ home after the redeploy](screenshots/playtest-redeploy-zh.png) | ![Chi è? home after the redeploy](screenshots/playtest-redeploy-it.png) |
