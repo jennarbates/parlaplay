@@ -9,6 +9,8 @@ Small games for people learning a language, on one site with one login: `parlapl
 
 Chi è? started on its own at [chie.parlaplay.games](https://chie.parlaplay.games), in [jennarbates/Italian](https://github.com/jennarbates/Italian). This repo merges it with Shéi. A guest who played at the old address keeps their progress: the old address hands it to the new one inside the browser ([spec 5.3](docs/spec.md#53-guest-handoff-from-chieparlaplaygames)).
 
+Documentation: [overview](docs/OVERVIEW.md) and [iteration log](docs/ITERATION-LOG.md).
+
 ## Planning
 
 I'm running this like a team project even though it's just me, partly to keep the scope under control and partly because I wanted to practice the process properly. All of it is public:
