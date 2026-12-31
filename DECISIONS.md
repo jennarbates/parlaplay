@@ -594,3 +594,7 @@ Things worth your answer or a fix if the project resumes. Rows 3 and 4 were fixe
 | Launch | Deploy, redirects, sender email, real-phone check, second migration (drops compatibility defaults), archive the two old repositories |
 
 Sources for this section: the "future work" part of each spec, and the relaunch review.
+
+## Notes from the chats archived on December 31, 2026
+
+- **Privacy note wording for analytics** (you, Dec 30: "the analytics wording is good"): "We count visits with Cloudflare Web Analytics, which uses no cookies and doesn't follow you to other sites." The exact full text is on board card `pp-analytics`. The analytics site itself is not created or approved yet.
