@@ -117,3 +117,7 @@ Dates are when each was merged (UTC). Commits pushed without a pull request are 
 ## December 31, 2026: audit follow-up
 
 **Tried:** added the proposed cards to the board through its script and recorded the owner's answers on two cards. **Happened:** 8 cards added, `pp-playtests` moved to Waiting on the owner. The move failed once because the board file was in use; a retry worked. **Decided:** run the playtests now on the playtest site; no payment build card until the money question is answered. The plan file was left as it was. Nothing was deployed and no invite was sent. **Next:** the owner sends the invites; the playtest site needs a redeploy first, which is not approved yet. Nothing visual to picture.
+
+## December 31, 2026: playtest redeploy, waiting on sign-in
+
+**Tried:** the owner approved redeploying the playtest site from `main`. **Happened:** `pnpm deploy:playtest` needs the Supabase CLI, which is not installed, so the build was run with the staging project's public key, read from the live playtest site. The build passed and the staging sign-in service answered. The deploy did not run: Wrangler is not signed in. **Next:** the owner signs in with `wrangler login`, then `wrangler deploy -c wrangler.playtest.jsonc`. Nothing has changed on the live playtest site, so there is nothing to picture.
