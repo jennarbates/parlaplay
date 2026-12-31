@@ -103,3 +103,13 @@ Reasons for individual choices are in [DECISIONS.md](../DECISIONS.md) and the sp
 | 2026-12-31 | #173 | open | Record notes from archived chats |
 
 Dates are when each was merged (UTC). Commits pushed without a pull request are in the git history.
+
+## December 31, 2026: long-term plan audit
+
+**Tried:** compared the project board's plan and cards with the repository, its issues, pull requests and milestones, and made read-only DNS and web checks. Result and diagram: [PLAN-AUDIT.md](PLAN-AUDIT.md). Nothing visual changed, so there are no screenshots.
+
+**Happened:** 11 cards (7 open, 4 done). Of 13 plan steps, 2 are done, 7 carded and 4 have no card. The spec, runbook and two issues still describe the handoff page that D24 dropped. Nothing planned can count guest players. The test suites were not rerun.
+
+**Decided:** write findings only. Fixing the stale documents, issues and cards was turned down for this change, because the audit was asked to leave the board and plan alone and one change does one thing. Business targets and pricing are left out because the repository is public.
+
+**Next:** the owner answers whether to lift the pause and which proposed cards to add.
