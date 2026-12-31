@@ -121,3 +121,11 @@ Dates are when each was merged (UTC). Commits pushed without a pull request are 
 ## December 31, 2026: playtest redeploy, waiting on sign-in
 
 **Tried:** the owner approved redeploying the playtest site from `main`. **Happened:** `pnpm deploy:playtest` needs the Supabase CLI, which is not installed, so the build was run with the staging project's public key, read from the live playtest site. The build passed and the staging sign-in service answered. The deploy did not run: Wrangler is not signed in. **Next:** the owner signs in with `wrangler login`, then `wrangler deploy -c wrangler.playtest.jsonc`. Nothing has changed on the live playtest site, so there is nothing to picture.
+
+## December 31, 2026: playtest site redeployed
+
+**Tried:** after the owner signed in to Cloudflare, deployed the build of `main` to the playtest Worker only. **Happened:** 69 files uploaded, version `5850b0e3-e687-4110-8503-85f6d4bf1bf0`. `/`, `/it`, `/zh`, `/quaderno/` and `/privacy` answered 200. A guest round of each game took one question and answered it, with no console errors. Not checked: the sign-in email, sync, a real phone. The production site and `chie.parlaplay.games` were not touched. **Next:** the owner tries the sign-in email once and sends the invites.
+
+| 谁？ home, phone width | Chi è? home, phone width |
+| --- | --- |
+| ![谁？ home after the redeploy](screenshots/playtest-redeploy-zh.png) | ![Chi è? home after the redeploy](screenshots/playtest-redeploy-it.png) |
