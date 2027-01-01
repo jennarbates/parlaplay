@@ -17,6 +17,26 @@ Reasons for individual choices are in [DECISIONS.md](../DECISIONS.md) and the sp
 | December 30 | Analytics wording approved | Not applied yet | Waiting for the deploy |
 | December 31 | Notes from archived chats (PR #173, open when this was written); this overview, log and screenshots | Documentation only | You asked for documentation of every project |
 
+## The screens on December 31, 2026
+
+From the screenshots taken for the overview.
+
+![Game picker on a phone](screenshots/picker-phone.png)
+
+*Game picker on a phone.*
+
+![Chi è? on desktop](screenshots/it-play-desktop.png)
+
+*Chi è? on desktop.*
+
+![谁？ on desktop](screenshots/zh-play-desktop.png)
+
+*谁？ on desktop.*
+
+![The workbook](screenshots/quaderno-desktop.png)
+
+*The workbook.*
+
 ## Every pull request
 
 | Date | PR | Result | What |
