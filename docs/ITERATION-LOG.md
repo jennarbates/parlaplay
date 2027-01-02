@@ -149,3 +149,9 @@ Dates are when each was merged (UTC). Commits pushed without a pull request are 
 | 谁？ home, phone width | Chi è? home, phone width |
 | --- | --- |
 | ![谁？ home after the redeploy](screenshots/playtest-redeploy-zh.png) | ![Chi è? home after the redeploy](screenshots/playtest-redeploy-it.png) |
+
+## December 29, 2026: link preview (PR #170), noted from the chat
+
+**Decided:** the link description does not say "free", because how parlaplay makes money was still undecided. Analytics was left to a later change.
+
+**Seen, not fixed:** three Chi è stato? browser tests are unreliable in WebKit. A reload test failed in one CI run and passed on rerun; two others were marked flaky in the same run. **Next:** look at them when work on Chi è stato? resumes. Nothing new to picture (the preview picture is `public/link-preview.png`).
